@@ -1,107 +1,101 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#10243a">
-<meta name="description" content="Central de marketing para clínica de fisioterapia e Pilates.">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10243a"><meta name="description" content="Central de marketing para fisioterapia e Pilates.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
 <title>Clinic Growth AI</title>
 <style>
-:root{--navy:#10243a;--blue:#235a83;--bg:#f3f6f9;--card:#fff;--muted:#687787;--line:#e3e9ef;--green:#18794e;--red:#b42318;--amber:#9a6700}
+:root{--navy:#10243a;--blue:#235a83;--bg:#f3f6f9;--line:#e3e9ef;--muted:#687787;--green:#18794e;--red:#b42318}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#172534;font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-header{background:var(--navy);color:#fff;padding:22px 18px 18px;padding-top:calc(18px + env(safe-area-inset-top))}
-header .sub{color:#c7d4df;font-size:12px;margin-top:4px}.wrap{max-width:900px;margin:auto;padding:16px 14px 92px}
-h1{font-size:21px;margin:0;font-weight:750}h2{font-size:18px;margin:8px 0 12px}.muted{color:var(--muted)}.small{font-size:12px}
-nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:#fff;border-top:1px solid var(--line);padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:5}
-nav button{border:0;background:none;color:#667788;font-size:11px;padding:5px 3px;display:flex;flex-direction:column;align-items:center;gap:3px}nav button.active{color:var(--blue);font-weight:700}nav b{font-size:19px}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px;box-shadow:0 2px 8px #132b3d08}
-.metric{font-size:26px;font-weight:750;margin-top:5px}.label{font-size:12px;color:var(--muted)}
-.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.agent{display:flex;align-items:center;gap:10px}.avatar{width:38px;height:38px;border-radius:12px;background:#e9f1f7;display:grid;place-items:center;font-size:19px}
-.pill{display:inline-block;border-radius:99px;padding:4px 8px;background:#edf2f6;color:#506172;font-size:11px}.pill.green{background:#e7f5ed;color:var(--green)}.pill.red{background:#fff0ee;color:var(--red)}.pill.amber{background:#fff5d9;color:var(--amber)}
-button,.btn{cursor:pointer} .primary{background:var(--blue);color:white;border:0;border-radius:10px;padding:11px 14px;font-weight:650}.secondary{background:#edf2f6;color:#24394d;border:1px solid var(--line);border-radius:10px;padding:9px 12px}.danger{background:#fff0ee;color:var(--red);border:1px solid #f4d1cd;border-radius:9px;padding:8px 10px}
-input,select,textarea{width:100%;border:1px solid #d5dee7;border-radius:10px;padding:11px;background:#fff;font:inherit;color:#172534;margin:5px 0 12px}label{font-size:12px;font-weight:650;color:#526273}
-.task-title{font-weight:650}.task-meta{font-size:12px;color:var(--muted);margin-top:5px}.section-head{display:flex;justify-content:space-between;align-items:center;margin:18px 0 10px}
-.empty{padding:22px;text-align:center;color:var(--muted)}.hidden{display:none!important}.notice{background:#fff8e8;border:1px solid #f0dfb5;border-radius:12px;padding:12px;font-size:12px;line-height:1.5;margin:12px 0}
-.modal{position:fixed;inset:0;background:#0b1d2dcc;display:flex;align-items:flex-end;z-index:10}.sheet{background:#fff;border-radius:18px 18px 0 0;padding:20px;width:100%;max-height:88vh;overflow:auto;padding-bottom:calc(20px + env(safe-area-inset-bottom))}
-@media(min-width:650px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding-top:24px}.modal{align-items:center;justify-content:center}.sheet{max-width:520px;border-radius:18px}}
+header{background:var(--navy);color:#fff;padding:20px 16px;padding-top:calc(18px + env(safe-area-inset-top))}
+h1{font-size:20px;margin:0}h2{font-size:18px;margin:8px 0 12px}.sub{color:#c7d4df;font-size:12px;margin-top:4px}
+.wrap{max-width:900px;margin:auto;padding:16px 14px 90px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.muted,.small{color:var(--muted)}.small{font-size:12px}
+button{cursor:pointer;border:0;border-radius:10px;padding:10px 13px;font-weight:650}.primary{background:var(--blue);color:white}.secondary{background:#edf2f6;color:#24394d;border:1px solid var(--line)}.danger{background:#fff0ee;color:var(--red)}
+input,select{width:100%;border:1px solid #d5dee7;border-radius:10px;padding:11px;background:#fff;font:inherit;margin:5px 0 12px}label{font-size:12px;font-weight:650;color:#526273}
+nav{position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 3px calc(8px + env(safe-area-inset-bottom));z-index:3}
+nav button{background:none;color:#667788;font-size:11px;padding:5px 3px}nav button.active{color:var(--blue)}nav b{display:block;font-size:18px}
+.hidden{display:none!important}.notice{background:#fff8e8;border:1px solid #f0dfb5;border-radius:12px;padding:12px;font-size:12px;line-height:1.5;margin:12px 0}
+.pill{font-size:11px;padding:4px 8px;border-radius:99px;background:#edf2f6}.green{color:var(--green)}.empty{text-align:center;color:var(--muted);padding:18px}
+.auth{max-width:440px;margin:8vh auto;padding:18px}.auth .card{padding:20px}.status{font-size:12px;color:#d7e4ee}
+@media(min-width:650px){.wrap{padding-top:24px}}
 </style>
 </head>
 <body>
-<header><div class="row"><div><h1>CLINIC GROWTH AI</h1><div class="sub">Marketing inteligente para fisioterapia e Pilates</div></div><span class="pill" style="background:#24445f;color:#fff">MVP 0.1</span></div></header>
-<main class="wrap">
-<section id="home">
- <div class="section-head"><div><h2>Painel geral</h2><div class="muted small">Visão da operação</div></div><button class="primary" onclick="openTask()">＋ Nova tarefa</button></div>
- <div class="cards">
-  <div class="card"><div class="label">Agentes cadastrados</div><div class="metric">7</div></div>
-  <div class="card"><div class="label">Tarefas abertas</div><div class="metric" id="openCount">0</div></div>
-  <div class="card"><div class="label">Aguardando revisão</div><div class="metric" id="reviewCount">0</div></div>
-  <div class="card"><div class="label">Atrasadas</div><div class="metric" id="lateCount">0</div></div>
+<header><div class="row"><div><h1>CLINIC GROWTH AI</h1><div class="sub">Marketing inteligente para fisioterapia e Pilates</div></div><span class="pill">V2 · NUVEM</span></div><div id="topStatus" class="status">Verificando conexão…</div></header>
+<section id="authView" class="auth">
+ <div class="card"><h2>Acessar sua conta</h2><p class="small muted">Entre com o usuário criado no Supabase.</p>
+ <label>E-mail</label><input id="email" type="email" autocomplete="username" placeholder="seuemail@exemplo.com">
+ <label>Senha</label><input id="password" type="password" autocomplete="current-password" placeholder="Sua senha">
+ <button class="primary" style="width:100%" onclick="signIn()">Entrar</button>
+ <p id="authMsg" class="small muted"></p>
+ <div class="notice">Se a confirmação de e-mail estiver ativada no Supabase, confirme o endereço antes de entrar. Não compartilhe sua senha.</div>
  </div>
- <div class="section-head"><h2>Equipe de agentes</h2><span class="pill">7 funções</span></div>
- <div id="homeAgents"></div>
- <div class="notice"><b>Transparência:</b> nesta versão, os agentes são perfis de trabalho e controle de tarefas. Eles ainda não executam ações autônomas nem usam modelos de IA.</div>
- <div class="section-head"><h2>Próximas tarefas</h2><button class="secondary" onclick="showTab('tasks')">Ver todas</button></div>
- <div id="homeTasks"></div>
 </section>
-<section id="agents" class="hidden"><h2>Equipe de agentes</h2><p class="muted small">Cada função tem responsabilidades e entregas próprias.</p><div id="agentList"></div></section>
-<section id="tasks" class="hidden"><div class="section-head"><h2>Gerenciador de tarefas</h2><button class="primary" onclick="openTask()">＋ Criar</button></div><div id="taskList"></div></section>
-<section id="marketing" class="hidden"><h2>Marketing</h2>
- <div class="card"><h3>Calendário editorial</h3><p class="muted small">Organize ideias e conteúdos antes de publicar.</p><label>Tema ou ideia de publicação</label><input id="idea" placeholder="Ex.: benefícios do Pilates para mobilidade"><label>Formato</label><select id="format"><option>Carrossel</option><option>Post estático</option><option>Reels</option><option>Stories</option></select><button class="primary" onclick="addIdea()">Adicionar ao planejamento</button></div>
- <div id="ideas"></div><div class="notice">Todo conteúdo sobre saúde deve ser revisado pela fisioterapeuta responsável antes de ser publicado. Não use promessas de cura ou resultados garantidos.</div>
-</section>
-<section id="network" class="hidden"><h2>Networking</h2><div class="card"><label>Nome do parceiro / negócio</label><input id="partner" placeholder="Ex.: academia, médico, empresa"><label>Tipo de parceria</label><select id="partnerType"><option>Academia</option><option>Médico ou profissional de saúde</option><option>Nutricionista</option><option>Empresa</option><option>Outro</option></select><label>Contato ou observação</label><input id="partnerNote" placeholder="Telefone, Instagram ou próximo passo"><button class="primary" onclick="addPartner()">Salvar contato</button></div><div id="partners"></div><div class="notice">Cadastre apenas contatos profissionais necessários e respeite a privacidade e as regras de comunicação aplicáveis.</div></section>
-<section id="settings" class="hidden"><h2>Configurações</h2><div class="card"><b>Dados deste aparelho</b><p class="muted small">As tarefas e ideias ficam salvas localmente neste navegador. Ainda não há sincronização entre seu iPhone e o aparelho da sua mãe.</p><button class="secondary" onclick="exportData()">Exportar backup JSON</button> <button class="danger" onclick="clearData()">Apagar dados locais</button></div><div class="card"><b>Próximas integrações</b><p class="muted small">Banco de dados compartilhado, login dos dois usuários, IA para pesquisa e criação, revisão profissional e notificações.</p></div></section>
+<main id="appView" class="wrap hidden">
+<section id="home"><h2>Painel geral</h2><div class="card"><b>Agentes cadastrados: 7</b><p class="small muted">Nesta versão, os agentes são perfis e responsabilidades. A IA autônoma será integrada em etapa separada.</p></div><div class="card"><div class="row"><b>Tarefas abertas</b><strong id="openCount">0</strong></div><div class="row"><b>Ideias de marketing</b><strong id="ideaCount">0</strong></div><div class="row"><b>Contatos</b><strong id="contactCount">0</strong></div></div><div id="homeTasks"></div></section>
+<section id="agents" class="hidden"><h2>Equipe de agentes</h2><div id="agentList"></div></section>
+<section id="tasks" class="hidden"><div class="row"><h2>Tarefas</h2><button class="primary" onclick="newTask()">＋ Criar</button></div><div class="card"><label>Descrição</label><input id="taskTitle" placeholder="Planejar conteúdo da semana"><label>Responsável</label><select id="taskAgent"></select><label>Prazo</label><input id="taskDate" type="date"><label>Status</label><select id="taskStatus"><option>Pendente</option><option>Em andamento</option><option>Em revisão</option><option>Aprovada</option><option>Reprovada</option></select><button class="primary" onclick="saveTask()">Salvar tarefa</button></div><div id="taskList"></div></section>
+<section id="marketing" class="hidden"><h2>Marketing</h2><div class="card"><label>Tema ou ideia de publicação</label><input id="ideaTitle" placeholder="5 benefícios do Pilates"><label>Formato</label><select id="ideaFormat"><option>Carrossel</option><option>Post estático</option><option>Reels</option><option>Stories</option></select><button class="primary" onclick="addIdea()">Adicionar ideia</button></div><div id="ideas"></div><div class="notice">Conteúdos de saúde precisam de revisão da profissional responsável antes da publicação. Não use dados de pacientes.</div></section>
+<section id="network" class="hidden"><h2>Networking</h2><div class="card"><label>Nome do contato / negócio</label><input id="contactName" placeholder="Academia, médico, empresa"><label>Organização ou tipo</label><input id="contactOrg" placeholder="Academia / profissional / empresa"><label>Observação de contato</label><input id="contactNote" placeholder="Instagram ou próximo passo"><button class="primary" onclick="addContact()">Salvar contato</button></div><div id="contacts"></div></section>
+<section id="settings" class="hidden"><h2>Conta e dados</h2><div class="card"><div id="userEmail" class="small muted"></div><p class="small">Os dados são carregados do Supabase para esta conta autenticada.</p><button class="secondary" onclick="refreshAll()">Atualizar dados</button> <button class="danger" onclick="signOut()">Sair da conta</button></div><div class="notice">Não armazene prontuários, diagnósticos, fotos ou informações clínicas identificáveis nesta ferramenta de marketing.</div></section>
 </main>
-<nav>
+<nav id="nav" class="hidden">
 <button class="active" data-tab="home" onclick="showTab('home')"><b>⌂</b>Início</button>
 <button data-tab="agents" onclick="showTab('agents')"><b>♙</b>Agentes</button>
 <button data-tab="tasks" onclick="showTab('tasks')"><b>☷</b>Tarefas</button>
 <button data-tab="marketing" onclick="showTab('marketing')"><b>✎</b>Marketing</button>
 <button data-tab="network" onclick="showTab('network')"><b>♧</b>Rede</button>
+<button data-tab="settings" onclick="showTab('settings')"><b>⚙</b>Conta</button>
 </nav>
-<div id="modal" class="modal hidden" onclick="if(event.target.id==='modal')closeTask()"><div class="sheet"><div class="row"><h2>Nova tarefa</h2><button class="secondary" onclick="closeTask()">Fechar</button></div>
-<label>Descrição</label><input id="taskTitle" placeholder="Ex.: Pesquisar temas para posts de Pilates">
-<label>Responsável</label><select id="taskAgent"></select>
-<label>Prazo</label><input id="taskDate" type="date">
-<label>Status</label><select id="taskStatus"><option value="Pendente">Pendente</option><option value="Em andamento">Em andamento</option><option value="Em revisão">Em revisão</option><option value="Aprovada">Aprovada</option></select>
-<button class="primary" style="width:100%" onclick="saveTask()">Salvar tarefa</button>
-</div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const agents=[
-["Pesquisador","Pesquisa ferramentas, tendências, concorrentes e oportunidades.","⌕"],
-["Estrategista","Transforma pesquisas em planos, prioridades e campanhas.","♟"],
-["Juiz","Audita entregas, registra critérios e aprova ou reprova.","⚖"],
-["Backend","Cuida de dados, regras, integrações e segurança.","▣"],
-["Frontend","Cuida das telas, navegação e experiência de uso.","▤"],
-["Integração e entrega","Testa conexões, qualidade e preparação para publicação.","⇄"],
-["Supervisor de cobrança","Monitora prazos, bloqueios e tarefas sem atualização.","◷"]
+const SUPABASE_URL="https://ytgvagykywbmljutnnup.supabase.co";
+const SUPABASE_ANON_KEY="sb_publishable_yuObVLhq8D0xaYr22vD2dQ_76Cf44QM";
+const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
+const agentRows=[
+["researcher","Pesquisador","Pesquisa ferramentas, tendências, concorrentes e oportunidades.","⌕"],
+["strategist","Estrategista","Transforma pesquisas em planos e campanhas.","♟"],
+["judge","Juiz","Audita entregas e registra critérios de qualidade.","⚖"],
+["backend","Desenvolvedor Backend","Cuida de dados, regras, integrações e segurança.","▣"],
+["frontend","Desenvolvedor Frontend","Cuida das telas e experiência de uso.","▤"],
+["integrator","Integrador","Testa conexões e preparação para publicação.","⇄"],
+["supervisor","Supervisor","Monitora prazos, bloqueios e tarefas sem atualização.","◷"]
 ];
-const key="clinicGrowthMvp01";
-let data=JSON.parse(localStorage.getItem(key)||'{"tasks":[],"ideas":[],"partners":[]}');
-function persist(){localStorage.setItem(key,JSON.stringify(data));render()}
-function showTab(tab){document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));document.getElementById(tab).classList.remove("hidden");document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));render()}
-function statusPill(s){let c=s==="Aprovada"?"green":s==="Em revisão"?"amber":s==="Atrasada"?"red":"";return `<span class="pill ${c}">${s}</span>`}
-function renderAgents(){let html=agents.map((a,i)=>`<div class="card row"><div class="agent"><div class="avatar">${a[2]}</div><div><b>${a[0]}</b><div class="muted small">${a[1]}</div></div></div><span class="pill">Disponível</span></div>`).join("");document.getElementById("agentList").innerHTML=html;document.getElementById("homeAgents").innerHTML=html}
-function renderTasks(){let tasks=data.tasks;let open=tasks.filter(t=>t.status!=="Aprovada").length;let review=tasks.filter(t=>t.status==="Em revisão").length;let late=tasks.filter(t=>t.status!=="Aprovada"&&t.date&&t.date<new Date().toISOString().slice(0,10)).length;document.getElementById("openCount").textContent=open;document.getElementById("reviewCount").textContent=review;document.getElementById("lateCount").textContent=late;
-let html=tasks.length?tasks.map((t,i)=>{let isLate=t.status!=="Aprovada"&&t.date&&t.date<new Date().toISOString().slice(0,10);return `<div class="card"><div class="row"><div class="task-title">${esc(t.title)}</div>${statusPill(isLate?"Atrasada":t.status)}</div><div class="task-meta">${esc(t.agent)} · Prazo: ${t.date?fmt(t.date):"não definido"}</div><div class="row" style="margin-top:12px"><select aria-label="Status da tarefa" onchange="changeStatus(${i},this.value)"><option ${t.status==="Pendente"?"selected":""}>Pendente</option><option ${t.status==="Em andamento"?"selected":""}>Em andamento</option><option ${t.status==="Em revisão"?"selected":""}>Em revisão</option><option ${t.status==="Aprovada"?"selected":""}>Aprovada</option><option ${t.status==="Reprovada"?"selected":""}>Reprovada</option></select><button class="danger" onclick="deleteTask(${i})">Excluir</button></div></div>`}).join('<div style="height:2px"></div>'):'<div class="card empty">Nenhuma tarefa cadastrada. Crie a primeira.</div>';document.getElementById("taskList").innerHTML=html;document.getElementById("homeTasks").innerHTML=tasks.slice(0,3).map(t=>`<div class="card row"><div><b>${esc(t.title)}</b><div class="task-meta">${esc(t.agent)}</div></div>${statusPill(t.status)}</div>`).join("")||'<div class="card empty">Nenhuma tarefa ainda.</div>'}
-function renderIdeas(){document.getElementById("ideas").innerHTML=data.ideas.map((x,i)=>`<div class="card"><div class="row"><b>${esc(x.title)}</b><span class="pill">${esc(x.format)}</span></div><div class="task-meta">Ideia em planejamento</div><button class="danger" style="margin-top:10px" onclick="data.ideas.splice(${i},1);persist()">Remover</button></div>`).join("")||'<div class="empty">Nenhuma ideia cadastrada.</div>'}
-function renderPartners(){document.getElementById("partners").innerHTML=data.partners.map((p,i)=>`<div class="card"><b>${esc(p.name)}</b><div class="task-meta">${esc(p.type)} · ${esc(p.note)}</div><button class="danger" style="margin-top:10px" onclick="data.partners.splice(${i},1);persist()">Remover</button></div>`).join("")||'<div class="empty">Nenhum contato cadastrado.</div>'}
-function render(){renderAgents();renderTasks();renderIdeas();renderPartners()}
-function openTask(){document.getElementById("modal").classList.remove("hidden")}
-function closeTask(){document.getElementById("modal").classList.add("hidden")}
-function saveTask(){let title=document.getElementById("taskTitle").value.trim();if(!title){alert("Informe a descrição da tarefa.");return}data.tasks.unshift({title,agent:document.getElementById("taskAgent").value,date:document.getElementById("taskDate").value,status:document.getElementById("taskStatus").value});document.getElementById("taskTitle").value="";closeTask();persist()}
-function changeStatus(i,s){data.tasks[i].status=s;persist()}
-function deleteTask(i){if(confirm("Excluir esta tarefa?")){data.tasks.splice(i,1);persist()}}
-function addIdea(){let title=document.getElementById("idea").value.trim();if(!title){alert("Digite uma ideia.");return}data.ideas.unshift({title,format:document.getElementById("format").value});document.getElementById("idea").value="";persist()}
-function addPartner(){let name=document.getElementById("partner").value.trim();if(!name){alert("Informe o nome do contato.");return}data.partners.unshift({name,type:document.getElementById("partnerType").value,note:document.getElementById("partnerNote").value.trim()});document.getElementById("partner").value="";document.getElementById("partnerNote").value="";persist()}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function fmt(s){return new Date(s+"T12:00:00").toLocaleDateString("pt-BR")}
-function exportData(){let a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.download="clinic-growth-backup.json";a.click();URL.revokeObjectURL(a.href)}
-function clearData(){if(confirm("Apagar todas as tarefas, ideias e contatos salvos neste aparelho?")){data={tasks:[],ideas:[],partners:[]};persist()}}
-document.getElementById("taskAgent").innerHTML=agents.map(a=>`<option>${a[0]}</option>`).join("");
-if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
-render();
-</script>
-</body></html>
+let currentUser=null, tasks=[], ideas=[], contacts=[];
+const $=id=>document.getElementById(id);
+function msg(t){$("authMsg").textContent=t}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function showTab(tab){document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));$(tab).classList.remove("hidden");document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab))}
+async function signIn(){let email=$("email").value.trim(),password=$("password").value;if(!email||!password){msg("Informe e-mail e senha.");return}msg("Entrando…");let {data,error}=await db.auth.signInWithPassword({email,password});if(error){msg("Não foi possível entrar: "+error.message);return}currentUser=data.user;await startApp()}
+async function signOut(){await db.auth.signOut();currentUser=null;$("appView").classList.add("hidden");$("nav").classList.add("hidden");$("authView").classList.remove("hidden");$("topStatus").textContent="Sessão encerrada."}
+async function startApp(){if(!currentUser)return;$("authView").classList.add("hidden");$("appView").classList.remove("hidden");$("nav").classList.remove("hidden");$("topStatus").textContent="Conectado à nuvem";$("userEmail").textContent=currentUser.email||"";await refreshAll();showTab("home")}
+async function refreshAll(){if(!currentUser)return;let [t,i,c]=await Promise.all([
+db.from("tasks").select("*").order("created_at",{ascending:false}),
+db.from("marketing_ideas").select("*").order("created_at",{ascending:false}),
+db.from("network_contacts").select("*").order("created_at",{ascending:false})
+]);let err=[t.error,i.error,c.error].find(Boolean);if(err){alert("Erro ao carregar dados: "+err.message);return}
+tasks=(t.data||[]).map(x=>({id:x.id,title:x.description||x.title||"",agent:agentRows.find(a=>a[0]===x.responsible_agent)?.[1]||x.responsible_agent||"Não atribuído",agentId:x.responsible_agent,date:x.due_date||"",status:x.status||"Pendente"}));
+ideas=(i.data||[]).map(x=>({id:x.id,title:x.title,format:x.platform||"Instagram",status:x.status}));
+contacts=(c.data||[]).map(x=>({id:x.id,name:x.name,org:x.organization||"",note:x.notes||x.contact_info||""}));
+render()}
+async function saveTask(){let title=$("taskTitle").value.trim();if(!title){alert("Informe a descrição.");return}let agentName=$("taskAgent").value,agent=agentRows.find(a=>a[1]===agentName);let {error}=await db.from("tasks").insert({title:title,description:title,responsible_agent:agent?.[0]||null,due_date:$("taskDate").value||null,status:$("taskStatus").value});if(error){alert("Erro ao salvar: "+error.message);return}$("taskTitle").value="";$("taskDate").value="";await refreshAll()}
+async function updateTask(id,status){let {error}=await db.from("tasks").update({status}).eq("id",id);if(error)alert(error.message);await refreshAll()}
+async function deleteTask(id){if(!confirm("Excluir esta tarefa?"))return;let {error}=await db.from("tasks").delete().eq("id",id);if(error)alert(error.message);await refreshAll()}
+async function addIdea(){let title=$("ideaTitle").value.trim();if(!title){alert("Digite uma ideia.");return}let {error}=await db.from("marketing_ideas").insert({title,platform:$("ideaFormat").value,status:"idea"});if(error){alert("Erro ao salvar: "+error.message);return}$("ideaTitle").value="";await refreshAll()}
+async function deleteIdea(id){if(!confirm("Remover esta ideia?"))return;let {error}=await db.from("marketing_ideas").delete().eq("id",id);if(error)alert(error.message);await refreshAll()}
+async function addContact(){let name=$("contactName").value.trim();if(!name){alert("Informe o nome.");return}let org=$("contactOrg").value.trim(),note=$("contactNote").value.trim();let {error}=await db.from("network_contacts").insert({name,organization:org,notes:note});if(error){alert("Erro ao salvar: "+error.message);return}$("contactName").value="";$("contactOrg").value="";$("contactNote").value="";await refreshAll()}
+async function deleteContact(id){if(!confirm("Excluir contato?"))return;let {error}=await db.from("network_contacts").delete().eq("id",id);if(error)alert(error.message);await refreshAll()}
+function newTask(){$("taskTitle").focus();showTab("tasks")}
+function render(){ $("openCount").textContent=tasks.filter(t=>t.status!=="Aprovada").length;$("ideaCount").textContent=ideas.length;$("contactCount").textContent=contacts.length;
+$("agentList").innerHTML=agentRows.map(a=>`<div class="card row"><div><b>${esc(a[1])}</b><div class="small muted">${esc(a[2])}</div></div><span class="pill">Disponível</span></div>`).join("");
+$("taskList").innerHTML=tasks.map(t=>`<div class="card"><div class="row"><b>${esc(t.title)}</b><span class="pill">${esc(t.status)}</span></div><p class="small muted">${esc(t.agent)} · Prazo: ${t.date?esc(t.date):"não definido"}</p><div class="row"><select aria-label="Status" onchange="updateTask('${t.id}',this.value)"><option ${t.status==="Pendente"?"selected":""}>Pendente</option><option ${t.status==="Em andamento"?"selected":""}>Em andamento</option><option ${t.status==="Em revisão"?"selected":""}>Em revisão</option><option ${t.status==="Aprovada"?"selected":""}>Aprovada</option><option ${t.status==="Reprovada"?"selected":""}>Reprovada</option></select><button class="danger" onclick="deleteTask('${t.id}')">Excluir</button></div></div>`).join("")||'<div class="empty">Nenhuma tarefa cadastrada.</div>';
+$("homeTasks").innerHTML=tasks.slice(0,3).map(t=>`<div class="card"><b>${esc(t.title)}</b><div class="small muted">${esc(t.agent)} · ${esc(t.status)}</div></div>`).join("")||'<div class="empty">Nenhuma tarefa cadastrada.</div>';
+$("ideas").innerHTML=ideas.map(x=>`<div class="card row"><div><b>${esc(x.title)}</b><div class="small muted">${esc(x.format)}</div></div><button class="danger" onclick="deleteIdea('${x.id}')">Remover</button></div>`).join("")||'<div class="empty">Nenhuma ideia cadastrada.</div>';
+$("contacts").innerHTML=contacts.map(x=>`<div class="card row"><div><b>${esc(x.name)}</b><div class="small muted">${esc(x.org)} · ${esc(x.note)}</div></div><button class="danger" onclick="deleteContact('${x.id}')">Remover</button></div>`).join("")||'<div class="empty">Nenhum contato cadastrado.</div>'}
+$("taskAgent").innerHTML=agentRows.map(a=>`<option>${esc(a[1])}</option>`).join("");
+db.auth.getSession().then(({data})=>{currentUser=data.session?.user||null;if(currentUser)startApp();else $("topStatus").textContent="Aguardando login"});
+db.auth.onAuthStateChange((_event,session)=>{if(session?.user){currentUser=session.user;startApp()}});
+if("serviceWorker"in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+</script></body></html>
